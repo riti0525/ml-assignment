@@ -8,7 +8,7 @@ Colab 실행 방법 (권장)
 노트북 첫 번째 셀에 원본 데이터가 포함되어 있어 구글 드라이브를 마운트하거나 데이터 파일을 따로 올릴 필요가 없습니다.
 
 1. 이 저장소에서 `concrete.ipynb` 파일을 다운로드합니다. (또는 Colab에서 바로 GitHub 탭을 통해 이 저장소 주소를 입력해 엽니다.)
-2. [Google Colab](https://colab.research.google.com/) 접속 후 파일 > 노트 열기 > 업로드로 `concrete.ipynb`를 엽니다.
+2. Google Colab 접속 후 파일 > 노트 열기 > 업로드로 `concrete.ipynb`를 엽니다.
 3. 상단 메뉴에서 런타임 > 모두 실행을 클릭합니다. (기본 Python 3 CPU 런타임 기준)
 4. 첫 셀이 실행되면 현재 작업 경로(`/content/data/slump_test.data`)에 데이터 파일이 자동 생성되고, 이후 전체 분석과 시각화가 순서대로 실행됩니다.
 5. 실행이 끝나면 왼쪽 파일 탭을 새로고침해 `results/` 폴더에 생성된 결과 파일(CSV 3개, PNG 3개)을 확인할 수 있습니다.
